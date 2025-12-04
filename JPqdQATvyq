@@ -1,0 +1,18 @@
+```python
+import random
+
+students = ["Alice", "Bob", "Charlie", "David", "Eve"]
+random.shuffle(students)
+
+for student in students:
+    print(f"{student} is a student in our class.")
+
+answers = ["A", "B", "C", "D", "E"]
+
+random_answer = random.choice(answers)
+print(f"The random answer is: {random_answer}")
+
+num_list = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+random_num = random.choice(num_list)
+print(f"The random number is: {random_num}")
+```
